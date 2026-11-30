@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 export const repoRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 export const defaultRepoUrl = "https://github.com/esphub-ai/awesome-adafruit-qt-py";
-export const supportedBoards = new Set(["adafruit/qt-py-esp32-pico", "adafruit/qt-py-esp32-s3-8mb"]);
+export const supportedBoards = new Set(["adafruit/qt-py-esp32-c3", "adafruit/qt-py-esp32-pico", "adafruit/qt-py-esp32-s3-4mb", "adafruit/qt-py-esp32-s3-8mb"]);
 
 export const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const uuidPattern =

@@ -33,9 +33,21 @@ CHIP_IDS = {
 }
 
 BOARDS = {
+    "adafruit/qt-py-esp32-c3": {
+        "soc": "esp32c3",
+        "flash_mb": 4,
+        "flash_bus": "quad",
+        "psram": None
+    },
     "adafruit/qt-py-esp32-pico": {
         "soc": "esp32",
         "flash_mb": 8,
+        "flash_bus": "quad",
+        "psram": "quad"
+    },
+    "adafruit/qt-py-esp32-s3-4mb": {
+        "soc": "esp32s3",
+        "flash_mb": 4,
         "flash_bus": "quad",
         "psram": "quad"
     },
