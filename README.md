@@ -15,8 +15,6 @@ EspHub projects and firmware examples for Adafruit QT Py ESP32 series.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `qt-py-esp32-pico-rgb-blink` | QT Py ESP32 Pico RGB Blink | `adafruit/qt-py-esp32-pico` | `3cbc3a84-0501-4063-a219-fca6602d33a2` |
-| `qt-py-esp32-s3-8mb-rgb-blink` | QT Py ESP32-S3 8MB RGB Blink | `adafruit/qt-py-esp32-s3-8mb` | `96f79a63-5352-4606-bd08-8bf5a2cbe5ff` |
 
 ## Local Validation & Build
 
