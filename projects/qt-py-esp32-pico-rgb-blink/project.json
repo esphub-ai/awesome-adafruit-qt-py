@@ -1,7 +1,7 @@
 {
   "id": "3cbc3a84-0501-4063-a219-fca6602d33a2",
   "name": "QT Py ESP32 Pico RGB Blink",
-  "description": "Enable NeoPixel power on GPIO8 and blink the onboard NeoPixel on GPIO5 at low brightness.",
+  "description": "EspHub adaptation for Adafruit QT Py ESP32 Pico based on espressif/esp-idf blink example (commit f5c3654a). Enable NeoPixel power on GPIO8 and blink the onboard NeoPixel on GPIO5 at low brightness.",
   "boards": [
     "adafruit/qt-py-esp32-pico"
   ],
