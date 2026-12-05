@@ -2,6 +2,13 @@
 
 EspHub projects and firmware examples for Adafruit QT Py ESP32 series.
 
+## On EspHub
+
+[EspHub](https://esphub.ai) gives coding agents such as Claude Code, Codex, and Cursor MCP tools to build, wirelessly OTA-flash, roll back, and remotely access ESP32 boards.
+
+- **Board pages:** [Adafruit QT Py ESP32-C3](https://esphub.ai/boards/adafruit/qt-py-esp32-c3) · [Adafruit QT Py ESP32 Pico](https://esphub.ai/boards/adafruit/qt-py-esp32-pico) · [Adafruit QT Py ESP32-S3 4MB Flash 2MB PSRAM](https://esphub.ai/boards/adafruit/qt-py-esp32-s3-4mb) · [Adafruit QT Py ESP32-S3 8MB](https://esphub.ai/boards/adafruit/qt-py-esp32-s3-8mb)
+- **Browse:** [All Adafruit boards](https://esphub.ai/boards/adafruit) · [All ESP32 boards](https://esphub.ai/boards) · [All projects](https://esphub.ai/projects)
+
 ## Supported Boards
 
 | Board ID | Model | SoC | Flash | PSRAM |
